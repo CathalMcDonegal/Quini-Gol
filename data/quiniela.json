@@ -1,83 +1,83 @@
 {
-  "journey": "25",
+  "journey": "26",
   "date": "Pròxima jornada",
   "matches": [
     {
       "number": 1,
-      "home": "Betis",
-      "away": "Rayo Vallecano"
+      "home": "Real Sociedad",
+      "away": "Real Madrid"
     },
     {
       "number": 2,
-      "home": "Málaga",
-      "away": "Athletic Club"
+      "home": "Albacete",
+      "away": "Las Palmas"
     },
     {
       "number": 3,
-      "home": "Elche",
-      "away": "At. Madrid"
+      "home": "Fc Cartagena",
+      "away": "Elche"
     },
     {
       "number": 4,
-      "home": "Real Madrid",
-      "away": "Alavés"
+      "home": "Cd Extremadura",
+      "away": "Betis"
     },
     {
       "number": 5,
-      "home": "Valencia",
-      "away": "Osasuna"
+      "home": "Cd Numancia",
+      "away": "Athletic Club"
     },
     {
       "number": 6,
-      "home": "Deportivo",
-      "away": "Barcelona"
+      "home": "Mirandés",
+      "away": "Leganés"
     },
     {
       "number": 7,
-      "home": "Celta",
-      "away": "Villarreal"
+      "home": "Almería",
+      "away": "Granada"
     },
     {
       "number": 8,
-      "home": "Real Sociedad",
-      "away": "Sevilla"
+      "home": "Cf Rayo Majadahonda",
+      "away": "Mallorca"
     },
     {
       "number": 9,
-      "home": "Las Palmas",
-      "away": "Andorra"
+      "home": "Sestao Rc",
+      "away": "Villarreal"
     },
     {
       "number": 10,
-      "home": "Albacete",
-      "away": "Tenerife"
+      "home": "Cd Atlético Paso",
+      "away": "Sevilla"
     },
     {
       "number": 11,
-      "home": "Eibar",
-      "away": "Burgos"
+      "home": "Sd Amorebieta",
+      "away": "Osasuna"
     },
     {
       "number": 12,
-      "home": "Granada",
-      "away": "Ceuta"
+      "home": "R. Zaragoza",
+      "away": "Burgos"
     },
     {
       "number": 13,
-      "home": "Mallorca",
-      "away": "Castellón"
+      "home": "Cd Coria",
+      "away": "Málaga"
     },
     {
       "number": 14,
-      "home": "Almería",
-      "away": "Sporting"
+      "home": "R Jaén Cf",
+      "away": "Valencia"
     },
     {
       "number": 15,
-      "home": "Espanyol",
-      "away": "Getafe"
+      "home": "Barcelona",
+      "away": "At. Madrid"
     }
   ],
   "source": "Calendari de La Quiniela (partits del butlletí publicat)",
-  "updated": "2026-11-28T16:08:14.389159Z"
+  "updated": "2026-11-29T16:12:33.333577Z"
 }
