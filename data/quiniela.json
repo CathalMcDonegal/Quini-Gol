@@ -1,83 +1,83 @@
 {
-  "journey": "26",
+  "journey": "27",
   "date": "Pròxima jornada",
   "matches": [
     {
       "number": 1,
-      "home": "Real Sociedad",
-      "away": "Real Madrid"
+      "home": "Racing de Santander",
+      "away": "Deportivo"
     },
     {
       "number": 2,
-      "home": "Albacete",
-      "away": "Las Palmas"
+      "home": "Rayo Vallecano",
+      "away": "Levante"
     },
     {
       "number": 3,
-      "home": "Fc Cartagena",
-      "away": "Elche"
+      "home": "Villarreal",
+      "away": "Real Sociedad"
     },
     {
       "number": 4,
-      "home": "Cd Extremadura",
-      "away": "Betis"
+      "home": "Barcelona",
+      "away": "Celta"
     },
     {
       "number": 5,
-      "home": "Cd Numancia",
-      "away": "Athletic Club"
+      "home": "Osasuna",
+      "away": "Elche"
     },
     {
       "number": 6,
-      "home": "Mirandés",
-      "away": "Leganés"
+      "home": "Athletic Club",
+      "away": "Real Madrid"
     },
     {
       "number": 7,
-      "home": "Almería",
-      "away": "Granada"
-    },
-    {
-      "number": 8,
-      "home": "Cf Rayo Majadahonda",
-      "away": "Mallorca"
-    },
-    {
-      "number": 9,
-      "home": "Sestao Rc",
-      "away": "Villarreal"
-    },
-    {
-      "number": 10,
-      "home": "Cd Atlético Paso",
-      "away": "Sevilla"
-    },
-    {
-      "number": 11,
-      "home": "Sd Amorebieta",
-      "away": "Osasuna"
-    },
-    {
-      "number": 12,
-      "home": "R. Zaragoza",
-      "away": "Burgos"
-    },
-    {
-      "number": 13,
-      "home": "Cd Coria",
-      "away": "Málaga"
-    },
-    {
-      "number": 14,
-      "home": "R Jaén Cf",
+      "home": "Getafe",
       "away": "Valencia"
     },
     {
+      "number": 8,
+      "home": "At. Madrid",
+      "away": "Betis"
+    },
+    {
+      "number": 9,
+      "home": "Burgos",
+      "away": "Cádiz"
+    },
+    {
+      "number": 10,
+      "home": "Castellón",
+      "away": "Almería"
+    },
+    {
+      "number": 11,
+      "home": "Ceuta",
+      "away": "Albacete"
+    },
+    {
+      "number": 12,
+      "home": "Córdoba",
+      "away": "Las Palmas"
+    },
+    {
+      "number": 13,
+      "home": "Sabadell",
+      "away": "Eibar"
+    },
+    {
+      "number": 14,
+      "home": "Sporting",
+      "away": "Granada"
+    },
+    {
       "number": 15,
-      "home": "Barcelona",
-      "away": "At. Madrid"
+      "home": "Sevilla",
+      "away": "Málaga"
     }
   ],
   "source": "Calendari de La Quiniela (partits del butlletí publicat)",
-  "updated": "2026-12-02T04:21:58.293950Z"
+  "updated": "2026-12-03T08:58:47.950640Z"
 }
