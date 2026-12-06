@@ -1,83 +1,83 @@
 {
-  "journey": "27",
+  "journey": "28",
   "date": "Pròxima jornada",
   "matches": [
     {
       "number": 1,
-      "home": "Racing de Santander",
-      "away": "Deportivo"
+      "home": "Villarreal",
+      "away": "Sabah"
     },
     {
       "number": 2,
-      "home": "Rayo Vallecano",
-      "away": "Levante"
+      "home": "Manchester United",
+      "away": "Leipzig"
     },
     {
       "number": 3,
-      "home": "Villarreal",
-      "away": "Real Sociedad"
+      "home": "Roma",
+      "away": "Sporting De Portugal"
     },
     {
       "number": 4,
-      "home": "Barcelona",
-      "away": "Celta"
+      "home": "Aston Villa",
+      "away": "PSG"
     },
     {
       "number": 5,
-      "home": "Osasuna",
-      "away": "Elche"
+      "home": "Nápoles",
+      "away": "Brujas"
     },
     {
       "number": 6,
-      "home": "Athletic Club",
-      "away": "Real Madrid"
+      "home": "Betis",
+      "away": "Como"
     },
     {
       "number": 7,
-      "home": "Getafe",
-      "away": "Valencia"
+      "home": "Borussia Dortmund",
+      "away": "Inter de Milán"
     },
     {
       "number": 8,
-      "home": "At. Madrid",
-      "away": "Betis"
+      "home": "Psv",
+      "away": "At. Madrid"
     },
     {
       "number": 9,
-      "home": "Burgos",
-      "away": "Cádiz"
+      "home": "Liverpool",
+      "away": "Oporto"
     },
     {
       "number": 10,
-      "home": "Castellón",
-      "away": "Almería"
+      "home": "Lens",
+      "away": "Bodo Glimt"
     },
     {
       "number": 11,
-      "home": "Ceuta",
-      "away": "Albacete"
+      "home": "Arsenal",
+      "away": "Real Madrid"
     },
     {
       "number": 12,
-      "home": "Córdoba",
-      "away": "Las Palmas"
+      "home": "Olympique",
+      "away": "Celta"
     },
     {
       "number": 13,
-      "home": "Sabadell",
-      "away": "Eibar"
+      "home": "Real Sociedad",
+      "away": "Sc Uniao Torreense"
     },
     {
       "number": 14,
-      "home": "Sporting",
-      "away": "Granada"
+      "home": "Getafe",
+      "away": "Inter Club D Escaldes"
     },
     {
       "number": 15,
-      "home": "Sevilla",
-      "away": "Málaga"
+      "home": "Barcelona",
+      "away": "Manchester City"
     }
   ],
   "source": "Calendari de La Quiniela (partits del butlletí publicat)",
-  "updated": "2026-12-05T16:19:23.616291Z"
+  "updated": "2026-12-06T16:19:59.895403Z"
 }
