@@ -9,11 +9,11 @@
   },
   {
     "team": "Real Madrid CF",
-    "played": 13,
-    "gf": 39,
-    "ga": 22,
+    "played": 14,
+    "gf": 42,
+    "ga": 24,
     "source": "FemGol",
-    "points": 30
+    "points": 33
   },
   {
     "team": "Atlético de Madrid",
@@ -24,18 +24,18 @@
     "points": 28
   },
   {
+    "team": "Madrid CFF",
+    "played": 14,
+    "gf": 22,
+    "ga": 33,
+    "source": "FemGol",
+    "points": 21
+  },
+  {
     "team": "Athletic Club",
     "played": 13,
     "gf": 19,
     "ga": 20,
-    "source": "FemGol",
-    "points": 20
-  },
-  {
-    "team": "Madrid CFF",
-    "played": 13,
-    "gf": 21,
-    "ga": 32,
     "source": "FemGol",
     "points": 20
   },
@@ -73,11 +73,11 @@
   },
   {
     "team": "FC Badalona Women",
-    "played": 13,
-    "gf": 17,
-    "ga": 26,
+    "played": 14,
+    "gf": 18,
+    "ga": 27,
     "source": "FemGol",
-    "points": 15
+    "points": 16
   },
   {
     "team": "Deportivo Abanca",
@@ -105,9 +105,9 @@
   },
   {
     "team": "Deportivo Alavés",
-    "played": 12,
-    "gf": 11,
-    "ga": 19,
+    "played": 13,
+    "gf": 13,
+    "ga": 22,
     "source": "FemGol",
     "points": 12
   },
