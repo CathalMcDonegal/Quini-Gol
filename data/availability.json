@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:53:57.719641+00:00",
+  "updated": "2026-12-12T00:19:23.234370+00:00",
   "source": "Fonts públiques",
   "configured": true,
   "leagues": [],
@@ -17,6 +17,10 @@
     {
       "name": "Mundo Deportivo - Femení",
       "url": "https://www.mundodeportivo.com/futbol/femenino"
+    },
+    {
+      "name": "Sancionadas para la jornada 14 de Liga F: Gema Climent, quinta de seis",
+      "url": "https://futboltotal.futbol/league/primera-division-femenina/noticias/sancionadas-jornada-14-liga-f-climent"
     },
     {
       "name": "Sancionadas para la jornada 13 de Liga F: tres partidos a Mrabet por lanzar una botella a la árbitra",
