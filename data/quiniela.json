@@ -1,83 +1,83 @@
 {
-  "journey": "29",
+  "journey": "30",
   "date": "Pròxima jornada",
   "matches": [
     {
       "number": 1,
-      "home": "Levante",
-      "away": "Alavés"
+      "home": "Antequera Cf",
+      "away": "Villarreal"
     },
     {
       "number": 2,
-      "home": "Villarreal",
-      "away": "Rayo Vallecano"
-    },
-    {
-      "number": 3,
-      "home": "Málaga",
+      "home": "R. Zaragoza",
       "away": "Barcelona"
     },
     {
+      "number": 3,
+      "home": "Fc Cartagena",
+      "away": "Sevilla"
+    },
+    {
       "number": 4,
-      "home": "Betis",
-      "away": "Racing de Santander"
+      "home": "Castellón",
+      "away": "Albacete"
     },
     {
       "number": 5,
-      "home": "At. Madrid",
-      "away": "Valencia"
+      "home": "Arosa Sc",
+      "away": "At. Madrid"
     },
     {
       "number": 6,
-      "home": "Deportivo",
-      "away": "Athletic Club"
+      "home": "Cf Rayo Majadahonda",
+      "away": "Osasuna"
     },
     {
       "number": 7,
-      "home": "Real Sociedad",
-      "away": "Getafe"
+      "home": "Sant Andreu",
+      "away": "Valencia"
     },
     {
       "number": 8,
-      "home": "Granada",
-      "away": "Girona"
+      "home": "Mirandés",
+      "away": "Deportivo"
     },
     {
       "number": 9,
-      "home": "Córdoba",
-      "away": "Castellón"
+      "home": "Cádiz",
+      "away": "Sporting"
     },
     {
       "number": 10,
-      "home": "Mallorca",
-      "away": "Burgos"
+      "home": "Granada",
+      "away": "Athletic Club"
     },
     {
       "number": 11,
-      "home": "Valencia (F)",
-      "away": "Barcelona (F)"
+      "home": "R. Avila",
+      "away": "Real Madrid"
     },
     {
       "number": 12,
-      "home": "Alavés (F)",
-      "away": "Real Madrid (F)"
+      "home": "Panathinaikos",
+      "away": "Brighton"
     },
     {
       "number": 13,
-      "home": "Real Sociedad (F)",
-      "away": "At. Madrid (F)"
+      "home": "Atalanta",
+      "away": "Mjallby"
     },
     {
       "number": 14,
-      "home": "Espanyol (F)",
-      "away": "Sevilla (F)"
+      "home": "Gent",
+      "away": "Brann"
     },
     {
       "number": 15,
-      "home": "Real Madrid",
-      "away": "Osasuna"
+      "home": "Ajax",
+      "away": "Getafe"
     }
   ],
   "source": "Calendari de La Quiniela (partits del butlletí publicat)",
-  "updated": "2026-12-12T00:26:55.520320Z"
+  "updated": "2026-12-12T23:02:36.052685Z"
 }
