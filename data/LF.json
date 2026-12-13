@@ -1,11 +1,11 @@
 [
   {
     "team": "FC Barcelona",
-    "played": 13,
-    "gf": 52,
-    "ga": 7,
+    "played": 14,
+    "gf": 54,
+    "ga": 8,
     "source": "FemGol",
-    "points": 34
+    "points": 37
   },
   {
     "team": "Real Madrid CF",
@@ -17,11 +17,27 @@
   },
   {
     "team": "Atlético de Madrid",
-    "played": 13,
+    "played": 14,
     "gf": 28,
     "ga": 14,
     "source": "FemGol",
-    "points": 28
+    "points": 29
+  },
+  {
+    "team": "Athletic Club",
+    "played": 14,
+    "gf": 21,
+    "ga": 20,
+    "source": "FemGol",
+    "points": 23
+  },
+  {
+    "team": "RCD Espanyol de Barcelona",
+    "played": 14,
+    "gf": 20,
+    "ga": 18,
+    "source": "FemGol",
+    "points": 21
   },
   {
     "team": "Madrid CFF",
@@ -32,44 +48,28 @@
     "points": 21
   },
   {
-    "team": "Athletic Club",
-    "played": 13,
-    "gf": 19,
-    "ga": 20,
+    "team": "Logroño United",
+    "played": 14,
+    "gf": 20,
+    "ga": 19,
     "source": "FemGol",
     "points": 20
   },
   {
-    "team": "Logroño United",
+    "team": "Costa Adeje Tenerife",
     "played": 13,
-    "gf": 18,
-    "ga": 17,
-    "source": "FemGol",
-    "points": 19
-  },
-  {
-    "team": "RCD Espanyol de Barcelona",
-    "played": 13,
-    "gf": 18,
-    "ga": 18,
+    "gf": 17,
+    "ga": 19,
     "source": "FemGol",
     "points": 18
   },
   {
-    "team": "Costa Adeje Tenerife",
-    "played": 12,
-    "gf": 17,
-    "ga": 19,
-    "source": "FemGol",
-    "points": 17
-  },
-  {
     "team": "Real Sociedad",
-    "played": 13,
+    "played": 14,
     "gf": 17,
     "ga": 21,
     "source": "FemGol",
-    "points": 17
+    "points": 18
   },
   {
     "team": "FC Badalona Women",
@@ -81,27 +81,27 @@
   },
   {
     "team": "Deportivo Abanca",
-    "played": 13,
-    "gf": 15,
-    "ga": 18,
+    "played": 14,
+    "gf": 17,
+    "ga": 20,
+    "source": "FemGol",
+    "points": 14
+  },
+  {
+    "team": "SD Eibar",
+    "played": 14,
+    "gf": 12,
+    "ga": 19,
     "source": "FemGol",
     "points": 13
   },
   {
     "team": "Sevilla FC",
-    "played": 13,
+    "played": 14,
     "gf": 13,
-    "ga": 19,
+    "ga": 21,
     "source": "FemGol",
     "points": 13
-  },
-  {
-    "team": "SD Eibar",
-    "played": 13,
-    "gf": 12,
-    "ga": 19,
-    "source": "FemGol",
-    "points": 12
   },
   {
     "team": "Deportivo Alavés",
@@ -113,17 +113,17 @@
   },
   {
     "team": "Granada CF",
-    "played": 13,
+    "played": 14,
     "gf": 10,
-    "ga": 22,
+    "ga": 24,
     "source": "FemGol",
     "points": 12
   },
   {
     "team": "VCF Femenino",
-    "played": 13,
-    "gf": 10,
-    "ga": 24,
+    "played": 14,
+    "gf": 11,
+    "ga": 26,
     "source": "FemGol",
     "points": 7
   }
