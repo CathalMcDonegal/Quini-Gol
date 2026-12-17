@@ -40,6 +40,14 @@
     "points": 21
   },
   {
+    "team": "Costa Adeje Tenerife",
+    "played": 14,
+    "gf": 18,
+    "ga": 19,
+    "source": "FemGol",
+    "points": 21
+  },
+  {
     "team": "Madrid CFF",
     "played": 14,
     "gf": 22,
@@ -54,14 +62,6 @@
     "ga": 19,
     "source": "FemGol",
     "points": 20
-  },
-  {
-    "team": "Costa Adeje Tenerife",
-    "played": 13,
-    "gf": 17,
-    "ga": 19,
-    "source": "FemGol",
-    "points": 18
   },
   {
     "team": "Real Sociedad",
@@ -105,9 +105,9 @@
   },
   {
     "team": "Deportivo Alavés",
-    "played": 13,
+    "played": 14,
     "gf": 13,
-    "ga": 22,
+    "ga": 23,
     "source": "FemGol",
     "points": 12
   },
