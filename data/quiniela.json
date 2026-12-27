@@ -1,83 +1,83 @@
 {
-  "journey": "32",
+  "journey": "33",
   "date": "Pròxima jornada",
   "matches": [
     {
       "number": 1,
-      "home": "Aston Villa",
-      "away": "Leeds"
+      "home": "Rayo Vallecano",
+      "away": "At. Madrid"
     },
     {
       "number": 2,
-      "home": "Everton",
-      "away": "Sunderland"
+      "home": "Levante",
+      "away": "Valencia"
     },
     {
       "number": 3,
-      "home": "Fulham",
-      "away": "Brighton"
+      "home": "Real Sociedad",
+      "away": "Osasuna"
     },
     {
       "number": 4,
-      "home": "Ipswich Town",
-      "away": "Brentford"
+      "home": "Villarreal",
+      "away": "Sevilla"
     },
     {
       "number": 5,
-      "home": "Tottenham",
-      "away": "Bournemouth"
+      "home": "Real Madrid",
+      "away": "Getafe"
     },
     {
       "number": 6,
-      "home": "Hull City",
-      "away": "Liverpool"
+      "home": "Málaga",
+      "away": "Elche"
     },
     {
       "number": 7,
-      "home": "Newcastle",
-      "away": "Manchester City"
+      "home": "Racing Santander",
+      "away": "Athletic Club"
     },
     {
       "number": 8,
-      "home": "Coventry",
-      "away": "Chelsea"
+      "home": "Celta",
+      "away": "Deportivo"
     },
     {
       "number": 9,
-      "home": "Manchester United",
-      "away": "Nottingham Forest"
+      "home": "Betis",
+      "away": "Alavés"
     },
     {
       "number": 10,
-      "home": "Celtic",
-      "away": "Motherwell"
+      "home": "Girona",
+      "away": "Sabadell"
     },
     {
       "number": 11,
-      "home": "Dundee",
-      "away": "St. Mirren"
+      "home": "R. Valladolid",
+      "away": "Burgos"
     },
     {
       "number": 12,
-      "home": "Falkirk",
-      "away": "Dundee United"
+      "home": "Granada",
+      "away": "Almería"
     },
     {
       "number": 13,
-      "home": "St. Johnstone",
-      "away": "Aberdeen"
+      "home": "Las Palmas",
+      "away": "Tenerife"
     },
     {
       "number": 14,
-      "home": "Kilmarnock",
-      "away": "Rangers"
+      "home": "R. Oviedo",
+      "away": "Castellón"
     },
     {
       "number": 15,
-      "home": "Crystal Palace",
-      "away": "Arsenal"
+      "home": "Espanyol",
+      "away": "Barcelona"
     }
   ],
   "source": "Calendari de La Quiniela (partits del butlletí publicat)",
-  "updated": "2026-12-26T14:07:21.555819Z"
+  "updated": "2026-12-27T14:29:25.688670Z"
 }
